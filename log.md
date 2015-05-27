@@ -5,9 +5,10 @@
 
 **`マルチサイト対応`**
 
-- 小説登録フォーム
-- 登録された小説の栞管理
-- 小説のタイトルによる検索機能
+- 小説の登録機能
+- 小説の栞管理機能
+- 小説の閲覧機能
+- タイトルによる小説の検索機能
 
 ![idea1](https://raw.githubusercontent.com/wiki/kiritantan/ShishoSan/images/log/20150527/idea1.jpg)
 
