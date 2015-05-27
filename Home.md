@@ -1,1 +1,1 @@
-Welcome to the WebNovelManager wiki!
+Welcome to the ShishoSan wiki!
